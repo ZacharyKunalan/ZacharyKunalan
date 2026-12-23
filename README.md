@@ -69,5 +69,4 @@ A voice-activated AI assistant for Windows, with a custom fine-tuned Whisper spe
 
 ## 📫 Get in Touch
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Zachary%20Kunalan-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zachary-kunalan-34b120388/)
 [![Email](https://img.shields.io/badge/Email-zacharyrk33%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:zacharyrk33@gmail.com)
